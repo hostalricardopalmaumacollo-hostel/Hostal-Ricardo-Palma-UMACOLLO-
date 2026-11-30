@@ -1,0 +1,22 @@
+# robots.txt para Hostal Ricardo Palma Umacollo
+# Sitio: https://hostalricardopalmaumacollo-hostel.github.io/Hostal-Ricardo-Palma-UMACOLLO-/
+
+User-agent: *
+Allow: /
+Disallow: /images/logo.png
+
+# Sitemap
+Sitemap: https://hostalricardopalmaumacollo-hostel.github.io/Hostal-Ricardo-Palma-UMACOLLO-/sitemap.xml
+
+# Permitir explícitamente a los principales buscadores
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
