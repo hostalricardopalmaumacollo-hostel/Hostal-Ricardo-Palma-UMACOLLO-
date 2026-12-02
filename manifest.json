@@ -1,0 +1,23 @@
+{
+  "name": "Hostal Ricardo Palma · Umacollo, Arequipa",
+  "short_name": "HRP Arequipa",
+  "description": "Hostal en Umacollo, Arequipa: servicio corporativo, cochera, agua caliente 24h y atención 24 horas.",
+  "lang": "es-PE",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F1E8",
+  "theme_color": "#3B2A22",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Reservar por WhatsApp", "url": "https://wa.me/51951501895" },
+    { "name": "Servicio corporativo", "url": "./#corporativo" }
+  ]
+}
