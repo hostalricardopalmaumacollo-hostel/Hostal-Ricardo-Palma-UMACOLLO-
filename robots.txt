@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /taxistas.html
+
+Sitemap: https://hostalricardopalmaumacollo-hostel.github.io/Hostal-Ricardo-Palma-UMACOLLO-/sitemap.xml
